@@ -22,7 +22,7 @@ spec:
       - envFrom:
           - configMapRef:
               name: hms-config
-        image: ghcr.io/quanted/hms_app:dev-kube-ed9247768938271cab262e289e0be8b534eb339f
+        image: ghcr.io/quanted/hms_app:dev-kube-093a4bba7d7e3ae64b196fdd67dcd584b8dd3905
         imagePullPolicy: Always
         name: hms-django
         readinessProbe:
