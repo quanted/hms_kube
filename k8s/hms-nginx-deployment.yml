@@ -22,7 +22,7 @@ spec:
       - envFrom:
         - configMapRef:
             name: hms-config
-        image: ghcr.io/quanted/hms-nginx:dev-kube-f82086e7965ffb85d48aa949ebb0df3f8c03451e
+        image: ghcr.io/quanted/hms-nginx:dev-kube-093a4bba7d7e3ae64b196fdd67dcd584b8dd3905
         imagePullPolicy: Always
         name: nginx
         readinessProbe:
