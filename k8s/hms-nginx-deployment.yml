@@ -45,11 +45,5 @@ spec:
         ports:
         - containerPort: 80
 #         - containerPort: 443
-        volumeMounts:
-        - mountPath: /src/collected_static
-          name: collected-static
-
-      volumes:
-      - name: collected-static
-        persistentVolumeClaim:
-          claimName: hms-collected-static-pvolume-claim
+        # Static files are baked into the image (copied from hms_app at build time),
+        # so no collected-static volume here - mounting one would hide them.

@@ -22,7 +22,7 @@ spec:
       - envFrom:
           - configMapRef:
               name: hms-config
-        image: ghcr.io/quanted/hms:dev-kube-0e5a048dd101a75288988bbd1e5916de9fbf8db0
+        image: ghcr.io/quanted/hms:dev-nick-2591b71c34a028c7684fe993fba5640f847ffd30
         imagePullPolicy: Always
         name: hms-dotnet
         readinessProbe:

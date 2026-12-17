@@ -22,7 +22,7 @@ spec:
       - envFrom:
           - configMapRef:
               name: hms-config
-        image: ghcr.io/quanted/hms_app:dev-kube-736b21e7918297be7f560a8d2989686ffe4f7443
+        image: ghcr.io/quanted/hms_app:dev-kube-ed9247768938271cab262e289e0be8b534eb339f
         imagePullPolicy: Always
         name: hms-django
         readinessProbe:
@@ -45,13 +45,6 @@ spec:
         ports:
         - containerPort: 8080
           protocol: TCP
-        volumeMounts:
-        - mountPath: /src/hms_app/collected_static
-          name: collected-static
       restartPolicy: Always
 
       schedulerName: default-scheduler
-      volumes:
-      - name: collected-static
-        persistentVolumeClaim:
-          claimName: hms-collected-static-pvolume-claim
